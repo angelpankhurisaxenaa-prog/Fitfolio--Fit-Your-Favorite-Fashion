@@ -1,0 +1,6 @@
+{
+  "name": "Fitfolio",
+  "description": "Personalised Clothing Fit Analysis System — Clothing should adapt to human variation, not the other way around.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
